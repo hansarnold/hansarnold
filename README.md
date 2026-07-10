@@ -2,6 +2,8 @@
 
 I'm **hansarnold**. I'm currently learning about systems and hardware, especially the layers where software meets the machine.
 
+I enjoy tinkering with software that lives in the terminal.
+
 <p>
   <img alt="GPU and CUDA" src="https://img.shields.io/badge/GPU%20%2F%20CUDA-76B900?style=flat-square&amp;logo=nvidia&amp;logoColor=white">
   <img alt="AI Systems" src="https://img.shields.io/badge/AI%20Systems-5A45FF?style=flat-square">
