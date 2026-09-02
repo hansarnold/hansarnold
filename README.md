@@ -9,6 +9,7 @@ I enjoy tinkering with software that lives in the terminal.
   <img alt="AI Systems" src="https://img.shields.io/badge/AI%20Systems-5A45FF?style=flat-square">
   <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=flat-square&amp;logo=rust&amp;logoColor=white">
   <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black">
+  <img alt="Yocto Project" src="https://img.shields.io/badge/Yocto%20Project-Embedded%20Linux-5C4EE5?style=flat-square">
   <img alt="Hardware" src="https://img.shields.io/badge/Hardware-0071C5?style=flat-square">
   <img alt="Free Software" src="https://img.shields.io/badge/Free%20Software-A42E2B?style=flat-square&amp;logo=gnu&amp;logoColor=white">
 </p>
