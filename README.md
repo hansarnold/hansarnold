@@ -16,6 +16,8 @@ I enjoy tinkering with software that lives in the terminal.
 
 ### Currently exploring
 
+🔭 Currently exploring PDD, AFD, and LLM inference optimization across heterogeneous hardware.
+
 - **GPU and AI systems:** GPU programming, CUDA, and efficient compute
 - **Hardware:** computer architecture, accelerators, and performance
 - **Systems programming:** Rust, low-level software, drivers, and tooling
